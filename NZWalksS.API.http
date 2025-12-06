@@ -1,0 +1,6 @@
+@NZWalksS.API_HostAddress = http://localhost:5005
+
+GET {{NZWalksS.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

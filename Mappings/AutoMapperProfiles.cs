@@ -1,0 +1,20 @@
+﻿using AutoMapper;
+using NZWalksS.API.Models.Domain;
+using NZWalksS.API.Models.Domain.DTO;
+
+namespace NZWalksS.API.Mappings
+{
+    public class AutoMapperProfiles : Profile
+    {
+        public AutoMapperProfiles()
+        {
+            CreateMap<Region, RegionDto>().ReverseMap();
+            CreateMap<AddRegionRequestDto, Region>().ReverseMap();
+            CreateMap<UpdateRegionRequestDto, Region>().ReverseMap();
+            CreateMap<AddWalkRequestDto, Walk>().ReverseMap();
+            CreateMap<Walk, WalkDto>().ReverseMap();
+        }
+    }
+
+    
+}
