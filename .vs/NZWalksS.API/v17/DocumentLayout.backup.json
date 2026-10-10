@@ -1,10 +1,14 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalks\\NZWalksS.API\\",
+  "WorkspaceRootPath": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalksS.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{86EFBBBC-8427-4402-BD75-6DD29FD45411}|NZWalksS.API.csproj|c:\\users\\ali amoo khadem\\desktop\\nzwalks\\nzwalkss.api\\mappings\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{86EFBBBC-8427-4402-BD75-6DD29FD45411}|NZWalksS.API.csproj|solutionrelative:mappings\\automapperprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{86EFBBBC-8427-4402-BD75-6DD29FD45411}|NZWalksS.API.csproj|c:\\users\\ali amoo khadem\\desktop\\nzwalkss.api\\data\\nzwalksdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86EFBBBC-8427-4402-BD75-6DD29FD45411}|NZWalksS.API.csproj|solutionrelative:data\\nzwalksdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86EFBBBC-8427-4402-BD75-6DD29FD45411}|NZWalksS.API.csproj|c:\\users\\ali amoo khadem\\desktop\\nzwalkss.api\\controllers\\regionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86EFBBBC-8427-4402-BD75-6DD29FD45411}|NZWalksS.API.csproj|solutionrelative:controllers\\regionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,15 +23,27 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AutoMapperProfiles.cs",
-              "DocumentMoniker": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalks\\NZWalksS.API\\Mappings\\AutoMapperProfiles.cs",
-              "RelativeDocumentMoniker": "Mappings\\AutoMapperProfiles.cs",
-              "ToolTip": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalks\\NZWalksS.API\\Mappings\\AutoMapperProfiles.cs",
-              "RelativeToolTip": "Mappings\\AutoMapperProfiles.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "NZWalksDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalksS.API\\Data\\NZWalksDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\NZWalksDbContext.cs",
+              "ToolTip": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalksS.API\\Data\\NZWalksDbContext.cs",
+              "RelativeToolTip": "Data\\NZWalksDbContext.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowDYAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-20T10:48:44.132Z",
+              "WhenOpened": "2025-12-10T20:51:41.122Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegionsController.cs",
+              "DocumentMoniker": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalksS.API\\Controllers\\RegionsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegionsController.cs",
+              "ToolTip": "C:\\Users\\ali amoo khadem\\Desktop\\NZWalksS.API\\Controllers\\RegionsController.cs",
+              "RelativeToolTip": "Controllers\\RegionsController.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwBMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:50:03.187Z"
             }
           ]
         }

@@ -12,8 +12,8 @@ using NZWalksS.API.Data;
 namespace NZWalksS.API.Migrations
 {
     [DbContext(typeof(NZWalksDbContext))]
-    [Migration("20251101204356_Seeding data for Difficulty and Region")]
-    partial class SeedingdataforDifficultyandRegion
+    [Migration("20251219105929_SeedRegionAndDifficulties")]
+    partial class SeedRegionAndDifficulties
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

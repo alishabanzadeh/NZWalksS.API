@@ -20,8 +20,10 @@ namespace NZWalksS.API.Models.Domain
         public Guid RegionId { get; set; }
 
 
-        // Navigation properties
+        #region Navigation
         public Difficulty Difficulty { get; set; }
         public Region Region { get; set; }
+
+        #endregion
     }
 }

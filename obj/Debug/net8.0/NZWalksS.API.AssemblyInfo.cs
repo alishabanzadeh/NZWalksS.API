@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NZWalksS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a35fd7705073cf8d9d7719dec29b4b52ffb5b55")]
 [assembly: System.Reflection.AssemblyProductAttribute("NZWalksS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NZWalksS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

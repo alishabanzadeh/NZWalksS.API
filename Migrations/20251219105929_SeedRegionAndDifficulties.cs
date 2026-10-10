@@ -8,7 +8,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace NZWalksS.API.Migrations
 {
     /// <inheritdoc />
-    public partial class SeedingdataforDifficultyandRegion : Migration
+    public partial class SeedRegionAndDifficulties : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)

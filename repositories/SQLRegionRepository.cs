@@ -51,7 +51,7 @@ namespace NZWalksS.API.repositories
         {
             var existingRegion = await dbContext.Regions.FirstOrDefaultAsync(x => x.Id == id);
 
-            if (existingRegion != null)
+            if (existingRegion == null)
             {
                 return null;
             }

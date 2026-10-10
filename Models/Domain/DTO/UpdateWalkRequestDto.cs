@@ -1,0 +1,28 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace NZWalksS.API.Models.Domain.DTO
+{
+    public class UpdateWalkRequestDto
+    {
+        [Required]
+        [MaxLength(100)]
+        public string Name { get; set; }
+
+        [Required]
+        [MaxLength(100)]
+        public string Description { get; set; }
+
+        [Required]
+        [Range(0, 50)]
+        public double LengthInKm { get; set; }
+
+        [Required]
+        public string? WalkImgUrl { get; set; }
+
+        [Required]
+        public Guid DifficultyId { get; set; }
+
+        [Required]
+        public Guid RegionId { get; set; }
+    }
+}
